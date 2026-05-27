@@ -1,0 +1,102 @@
+body {
+
+    font-family: 'Open Sans', sans-serif;
+
+    background-color: #F5F7FA;
+
+    color: #2C3E50;
+
+}
+
+h1,
+h2,
+h3 {
+
+    font-family: 'Inter', sans-serif;
+
+    font-weight: bold;
+
+}
+
+.fondo-azul {
+
+    background-color: #1B365D;
+
+}
+
+.banner-principal {
+
+    background-image: linear-gradient(
+        rgba(27,54,93,0.8),
+        rgba(74,144,226,0.7)
+    );
+
+    height: 90vh;
+
+}
+
+.banner-principal h1 {
+
+    font-size: 60px;
+
+}
+
+.banner-principal h2 {
+
+    font-size: 35px;
+
+}
+
+.boton-alerta {
+
+    margin-top: 20px;
+
+    font-weight: bold;
+
+}
+
+.titulo-seccion {
+
+    color: #1B365D;
+
+    margin-bottom: 20px;
+
+}
+
+.sombra-card {
+
+    border: none;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+
+}
+
+.footer {
+
+    background-color: #1B365D;
+
+}
+
+table {
+
+    background-color: white;
+
+}
+
+@media(max-width:768px) {
+
+    .banner-principal h1 {
+
+        font-size: 40px;
+
+    }
+
+    .banner-principal h2 {
+
+        font-size: 25px;
+
+    }
+
+}
